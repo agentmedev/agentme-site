@@ -2,11 +2,13 @@ Checking agentme-site...
 Vercel CLI 44.7.3
 Retrieving project…
 Fetching deployments in ksuite-projects
-> Deployments for ksuite-projects/agentme-site [123ms]
+> Deployments for ksuite-projects/agentme-site [122ms]
 
   Age     Deployment                                                    Status      Environment     Duration     Username       
-  35m     https://agentme-site-hmvfba22k-ksuite-projects.vercel.app     ● Ready     Production      5s           agentmedev     
+  15m     https://agentme-site-d1abaqjwd-ksuite-projects.vercel.app     ● Ready     Production      6s           agentmedev     
+  55m     https://agentme-site-hmvfba22k-ksuite-projects.vercel.app     ● Ready     Production      5s           agentmedev     
 
+https://agentme-site-d1abaqjwd-ksuite-projects.vercel.app
 https://agentme-site-hmvfba22k-ksuite-projects.vercel.app
 On branch master
 Changes not staged for commit:
